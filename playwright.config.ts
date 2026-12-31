@@ -41,7 +41,11 @@ export default defineConfig({
   // HTML report to playwright-report/ so the workflow can upload it
   // as an artifact (without this, upload-artifact finds no files).
   reporter: process.env.CI
-    ? [['list'], ['html', { open: 'never' }]]
+    ? [
+        ['list'],
+        ['html', { open: 'never' }],
+        ['junit', { outputFile: 'test-results/junit.xml' }],
+      ]
     : 'list',
   use: {
     baseURL: 'https://www.saucedemo.com',
