@@ -37,7 +37,12 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : undefined,
-  reporter: 'list',
+  // Locally just list results in the terminal. In CI also write the
+  // HTML report to playwright-report/ so the workflow can upload it
+  // as an artifact (without this, upload-artifact finds no files).
+  reporter: process.env.CI
+    ? [['list'], ['html', { open: 'never' }]]
+    : 'list',
   use: {
     baseURL: 'https://www.saucedemo.com',
     proxy: proxyFromEnv(),

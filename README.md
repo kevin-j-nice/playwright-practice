@@ -17,7 +17,7 @@ not claimed here or on the resume.
 |---|---|---|
 | `tests/login.spec.ts` | 4 | Valid login, locked-out user, wrong password, empty login |
 | `tests/cart.spec.ts` | 3 | Add to cart + badge, add two / remove one, sort by price low-to-high |
-| `tests/checkout.spec.ts` | 3 | Data-driven checkout end-to-end (2 users, 3 cart combinations) |
+| `tests/checkout.spec.ts` | 3 | Data-driven checkout end-to-end (2 users, 3 cart combinations). The `problem_user` case is an expected failure (`test.fail()`): SauceDemo deliberately breaks that account — text typed into Last Name lands in First Name, so checkout is blocked with "Error: Last Name is required". The test asserts the correct behaviour and runs every time; it counts as passing while the bug exists |
 | `tests/api.spec.ts` | 2 | API checks with Playwright `request`: SauceDemo returns 200, JSONPlaceholder user API returns the expected user |
 
 Page Objects live in `pages/` (`LoginPage`, `InventoryPage`, `CartPage`,
