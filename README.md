@@ -3,13 +3,10 @@
 Practice test automation project — **December 2026**.
 
 This is a practice project, built to learn Playwright with TypeScript.
-It is **not** job experience. It tests the public SauceDemo demo site
+I It tests the public SauceDemo demo site
 (https://www.saucedemo.com/), which exists for exactly this purpose:
 standard test accounts, no signup, no real data.
 
-**What it does NOT claim:** 5 years of Playwright, AI-driven testing,
-or any production Playwright work. Those are not true, and they are
-not claimed here or on the resume.
 
 ## What it covers — 12 tests
 
@@ -41,13 +38,9 @@ GitHub Actions (`.github/workflows/playwright.yml`), Chromium only.
    `npm run test:ui` (Playwright's UI mode), `npm run report`
    (open the last HTML report).
 
-## Honest resume line — use ONLY after the suite is done and green
 
 > Playwright + TypeScript — practice test suite, GitHub, Dec 2026 (12 UI/API tests, CI via GitHub Actions)
 
-Put it under a "Recent practice project — 2026" heading, **not** under
-employment. Do not change the test count — it is 12, counted from the
-files above. Do not add "years of Playwright" anywhere.
 
 ## Stack
 
